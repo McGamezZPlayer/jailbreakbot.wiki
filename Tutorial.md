@@ -10,7 +10,7 @@ Note: No clue what the compatibility_emoji is, but according to the files, it mi
 2. google_api_key, [Here](https://console.developers.google.com) get to the api section, create a new project, use the YouTube Data API v3, create credentials, use on cli, copy key.
 3. Owner, that is you.
 ### III Filling in the blanks:
-1. For roles it is simple: **_once you have made the role make it mentionable_,** type anywhere on the server "\@[Role name here]" replacing the part in [] with the role, don't include the [] or "" either, eg. \@Muted and only copy the numbers.
+1. For roles it is simple: **_once you have made the role make it mentionable_,** type anywhere on the server "(Backslash)@[Role name here]" replacing the part in [ ] with the role, don't include the [ ] or "" either, eg. [this](https://imgur.com/a/kLgmqUI) and only copy the numbers.
 2. Channels, right click on channels and copy id.
 3. Servers, right click on the servers and copy id.
 4. Owner, right click on your profile and click copy id.
