@@ -14,3 +14,13 @@ Note: No clue what the compatibility_emoji is, but according to the files, it mi
 2. Channels, right click on channels and copy id.
 3. Servers, right click on the servers and copy id.
 4. Owner, right click on your profile and click copy id.
+### IV Setting up the bot:
+Note: this section gets a bit tricky depending on your OS, but it is still very similar between each.
+1. Requirements: Nodejs, npm comes with it, I recommend the latest version, some console, maybe python, and I believe that is all for now.
+2. Install needed packages by going to the folder and running npm install (ignore peer dependencies for now).
+3. For the peer dependencies, you should only have to get node-opus@0.2.7 (0.2.7 is the version, it is recommended).
+**Note: Do not get opusscript as it is not recommended and it _might_ conflict with node-opus.**
+4. Try to run the bot using "node index.js" without the "", if you get an error it is most likely not installed dependencies, so if it tells you say "dependencies not found" use npm and install them that way.
+**Note: sqlite3 does not premade binaries for the raspberrypi, so to install it use npm install sqlite3@2.0.0 --build-from-source**
+5. In order for you to play music, you must make sure you have installed BOTH fluent-ffmpeg and ffmpeg from using npm install, if one isn't installed, it won't work.
+### That should be all, but if you are having issues, I (DeSunDo#8398 discord) may be able to help, but you should probably ask the creator alexdominat for help, as he created the bot.
